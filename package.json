@@ -1,21 +1,32 @@
 {
-  "name": "assignment-w2d2",
-  "version": "0.1.0",
-  "private": true,
-  "type": "module",
+  "name": "basic-llm-usecases",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
   "scripts": {
-    "build": "tsc -p tsconfig.json",
-    "start": "node dist/index.js",
-    "lint": "eslint .",
-    "format": "prettier --write ."
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.6.0",
+      "onFail": "download"
+    }
+  },
+  "type": "module",
   "devDependencies": {
-    "typescript": "^5.7.0",
-    "eslint": "^9.39.1",
-    "@eslint/js": "^9.39.1",
-    "typescript-eslint": "^8.48.0",
-    "globals": "^17.0.0",
-    "eslint-config-prettier": "^10.1.8",
-    "prettier": "^3.7.3"
+    "@types/node": "^26.0.0",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@anvia/core": "^0.7.1",
+    "@anvia/openai": "^0.3.13",
+    "@tavily/core": "^0.7.6",
+    "dotenv": "^17.4.2",
+    "zod": "^4.4.3"
   }
 }
